@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michel Santos | Portfólio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <h1>Michel Santos</h1>
+  <ul>
+    <li><a href="#projetos">Projetos</a></li>
+    <li><a href="#habilidades">Experiência</a></li>
+    <li><a href="#github">GitHub</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h2>Michel Santos</h2>
+  <p>Desenvolvedor Full-Stack • Técnico de Informática • Criador de Apps</p>
+  <a href="#projetos" class="btn">Ver Projetos</a>
+</header>
+
+<section id="habilidades">
+  <h2>Habilidades Técnicas</h2>
+  <div class="skills">
+    <div class="skill">Next.js</div>
+    <div class="skill">React</div>
+    <div class="skill">TypeScript</div>
+    <div class="skill">Supabase</div>
+    <div class="skill">Tailwind</div>
+    <div class="skill">Editor Spck</div>
+    <div class="skill">WordPress</div>
+    <div class="skill">Framer</div>
+    <div class="skill">Android Studio</div>
+    <div class="skill">Montagem e Manutenção de Micros</div>
+    <div class="skill">Remoção de Vírus</div>
+    <div class="skill">Software PC & Celular</div>
+    <div class="skill">Técnico de Informática</div>
+    <div class="skill">Ciência da Computação</div>
+  </div>
+</section>
+
+<section id="projetos">
+  <h2>Projetos</h2>
+  <div class="projects">
+
+    <div class="project">
+      <h3>Deeper Cristão</h3>
+      <p>Aplicativo cristão focado em jejum, oração e acompanhamento espiritual.</p>
+    </div>
+
+    <div class="project">
+      <h3>App Ave Maria</h3>
+      <p>Aplicativo de orações e acompanhamento religioso para dispositivos Android.</p>
+    </div>
+
+    <div class="project">
+      <h3>Sistemas Web SaaS</h3>
+      <p>Criação de sistemas como AgendeJá, CorrijaJá e plataformas com Supabase e Vercel.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="github">
+  <h2>GitHub</h2>
+  <p style="text-align:center;">
+    Confira meus códigos e projetos no GitHub:<br><br>
+    <a class="btn" href="https://github.com/Master1242827" target="_blank">
+      Acessar GitHub
+    </a>
+  </p>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <p style="text-align:center;">
+    WhatsApp: (21) 99515-7878<br>
+    Email: michel.santos2158@gmail.com
+  </p>
+</section>
+
+<footer>
+  © 2026 Michel Santos • Portfólio Profissional
+</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+  sections.forEach(sec => {
+    const top = sec.getBoundingClientRect().top;
+    if(top < window.innerHeight - 100){
+      sec.classList.add("show");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
